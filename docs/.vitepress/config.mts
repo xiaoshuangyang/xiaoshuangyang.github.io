@@ -3,11 +3,10 @@ import { defineConfig } from 'vitepress'
 // https://vitepress.dev/zh/reference/site-config
 export default defineConfig({
   lang: 'zh-CN',
-  title: '我的技术空间',
-  description: '个人简历与项目问题解决方案记录',
+  title: '焦昂 · 前端技术空间',
+  description: '焦昂的个人简历与项目问题解决方案记录',
 
-  // 部署到 https://<用户名>.github.io 仓库时用 '/'
-  // 如果部署到普通仓库（如 resume），需改为 '/resume/'
+  // 部署到 https://xiaoshuangyang.github.io，base 保持 '/'
   base: '/',
 
   themeConfig: {
@@ -23,20 +22,22 @@ export default defineConfig({
           text: '项目记录',
           items: [
             { text: '总览', link: '/projects/' },
-            { text: '示例：EDMS 问题排查', link: '/projects/example-project' }
+            { text: '鸿象应急指挥调度平台', link: '/projects/hongxiang-gis' },
+            { text: '阿Q验货', link: '/projects/aq-inspection' },
+            { text: '墨加师家端小程序', link: '/projects/mojia-miniapp' },
+            { text: 'UpToDate 案例大赛', link: '/projects/uptodate-case' }
           ]
         }
       ]
     },
 
     socialLinks: [
-      // 替换成你自己的 GitHub 主页
-      { icon: 'github', link: 'https://github.com/your-username' }
+      { icon: 'github', link: 'https://github.com/xiaoshuangyang' }
     ],
 
     footer: {
       message: '基于 VitePress 构建，托管于 GitHub Pages',
-      copyright: 'Copyright © 2026'
+      copyright: 'Copyright © 2026 焦昂'
     },
 
     outline: { label: '本页目录' },

@@ -1,30 +1,41 @@
 # 关于我
 
-> 把下面占位内容替换成你自己的信息即可。
+我是焦昂，Web 前端开发工程师，4 年开发经验（含半年实习）。负责过 PC 管理端、GIS 一张图、微信小程序与移动端 H5 等多种交付形态的项目，熟悉从需求理解、技术方案、接口对接、前后端联调到验收修复的完整开发流程，能独立承担模块级开发任务。
 
-## 个人简介
+## 基本信息
 
-前端开发工程师，X 年经验，主要使用 Vue 技术栈，参与过企业级文档管理系统（EDMS）等项目的设计与开发。擅长将复杂的业务问题拆解为可落地的技术方案，并习惯将踩坑经验沉淀成文档。
+- **求职岗位**：Web 前端开发
+- **工作年限**：4 年（含实习）
+- **电话**：17384430859
+- **邮箱**：2974369370@qq.com
+- **GitHub**：[xiaoshuangyang](https://github.com/xiaoshuangyang)
 
-## 技能栈
+## 个人技能
 
-- **框架**：Vue 2/3、Vite、VitePress
-- **语言**：JavaScript / TypeScript、HTML / CSS
-- **工程化**：UmiJS / Max、pnpm、ESLint、Git 协作
-- **其他**：ECharts 数据可视化、浏览器性能优化、组件库封装
+- **语言基础**：精通 HTML5/CSS3/JavaScript（ES6+），熟悉 Promise、async/await 与模块化开发，具备 TypeScript 实际项目经验
+- **框架生态**：精通 Vue2/Vue3 全家桶（Vuex、vue-router 动态路由与权限）与 React 技术栈（Hooks、UmiJS），能独立完成复杂页面与组件设计；熟练使用 Element UI、Ant Design（Vue）、Vant、Semi Design 及 ECharts 数据可视化
+- **GIS 开发**：熟悉 Cesium 三维与 OpenLayers 二维地图开发，熟练使用高德地图 API，有量算、取点、选址等 GIS 功能的多项目落地经验
+- **跨端开发**：熟悉微信小程序原生开发（分包架构、自定义 TabBar、订阅消息、md5 接口签名、版本更新管理）
+- **样式方案**：熟练使用 sass/less 编写样式，了解主题定制与深浅色双主题适配
+- **协作与交付**：熟练使用 Git 协同开发与 jeecg 低代码平台；能够输出技术方案、接口对接文档与联调验收清单，推动前后端契约对齐与缺陷闭环
+
+## 工作经历
+
+**江苏奇点闪耀科技有限公司** · 前端工程师 · 2022.12 - 至今（含半年实习）
+
+负责公司多个 Web 项目的前端开发工作，交付形态覆盖 PC 管理端、GIS 一张图、微信小程序与移动端 H5：能够根据 UI 设计稿高还原度还原页面，根据产品原型完成交互与功能开发，与产品、后端、UI 高效协作。代表项目见[项目记录](/projects/)。
 
 ## 项目经历
 
-| 项目 | 角色 | 主要内容 |
+| 项目 | 时间 | 角色 |
 | --- | --- | --- |
-| EDMS 文档管理系统 | 前端开发 | 桌面端基于 Vue 的 PC 客户端开发，详见[项目记录](/projects/) |
-| （补充你的其他项目） | — | — |
+| [鸿象应急指挥调度平台](/projects/hongxiang-gis) | 2023.09 - 至今 | GIS 一张图 / 仪表盘 / Overlay 前端开发 |
+| [阿Q验货](/projects/aq-inspection) | 2023.03 - 2025.03 | PC 端、内管端前端开发 |
+| [墨加师家端微信小程序](/projects/mojia-miniapp) | 2024.03 - 2024.06 | 小程序架构设计与核心模块开发 |
+| [UpToDate 临床顾问案例大赛](/projects/uptodate-case) | 2025.03 - 2026.04 | PC / H5 / 内管端前端开发 |
 
 ## 教育背景
 
-XX 大学 · XX 专业 · 20XX - 20XX
+**江苏海事职业技术学院** · 软件技术（专科） · 2020.09 - 2023.06
 
-## 联系方式
-
-- GitHub：[github.com/your-username](https://github.com/your-username)
-- 邮箱：your-email@example.com
+主修课程：计算机网络基础、JavaScript 程序设计、JavaScript 高级编程、前端高级应用开发、前端框架应用开发等。

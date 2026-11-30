@@ -2,8 +2,8 @@
 layout: home
 
 hero:
-  name: "你的名字"
-  tagline: 前端开发工程师 · Vue 技术栈 · 专注工程质量与问题排查
+  name: "焦昂"
+  tagline: Web 前端开发工程师 · Vue / React 双栈 · GIS 与数据可视化
   actions:
     - theme: brand
       text: 查看项目记录
@@ -14,15 +14,15 @@ hero:
 
 features:
   - title: 个人简历
-    details: 教育背景、技能栈、工作经历与联系方式一览。
+    details: 4 年前端开发经验（含实习），熟悉从需求理解、技术方案到联调验收的完整交付流程。
     link: /about
     linkText: 了解更多
   - title: 项目实践
-    details: 记录参与过的项目：背景、职责、技术方案与产出。
+    details: GIS 一张图、验货业务平台、微信小程序、医疗案例大赛平台等多个完整项目。
     link: /projects/
     linkText: 浏览项目
   - title: 问题与解决方案
     details: 沉淀每个项目中踩过的坑、排查过程和最终解法，形成可复用的经验库。
-    link: /projects/example-project
+    link: /projects/hongxiang-gis
     linkText: 看一个示例
 ---
