@@ -21,4 +21,17 @@
 
 ## 问题与解决方案记录
 
-> 在这个项目中遇到的实际问题会持续记录在这里，按"背景 → 现象 → 排查 → 根因 → 解法 → 经验"的结构整理。
+### 记录：第三方组件库入口缺失/为空，构建与运行时双报错
+
+**背景**：项目依赖合作方私有组件库 `@wk/components-react16`（以本地 tgz 包安装，无法修改源码重新发包）。
+
+**现象**：webpack 构建报 `Module not found`——库内部分子模块目录（component-api-lib、lib-randomId、forms-lib 等）的 `index.js` 缺失或为 0 字节，经相对路径 `../xxx` 导入时失败；个别环境下还出现 `componentApi`/`classNames` 运行时 `undefined is not a function`。
+
+**根因**：该库发包产物中子模块入口文件不完整——`index.js` 缺失或为空，而真正的导出都在同目录的 `library.js` 里；某些打包环境下 `index → library` 的导出链路还会整体丢失。
+
+**解法**：做了两层兜底——
+
+1. **构建期**：`package.json` 的 `postinstall` 钩子执行补丁脚本，递归扫描 `dist` 与 `_module_es6` 下所有存在 `library.js` 的子目录，`index.js` 缺失则创建、为 0 字节则重写为 `export * from "./library"`（CJS 版对应 `module.exports = require("./library")`）；关键步骤写日志文件，便于 CI 环境排查，补丁失败不阻断安装。
+2. **运行时**：入口处引入 runtime 补丁，当打包结果中 `index → library` 导出链路仍然丢失时，把 `library` 的导出回填到 `index`，避免运行时 undefined。
+
+**经验**：对不可控的第三方/私有包，`postinstall` 补丁 + 日志落盘是标准化的兜底手段；补丁要设计成幂等（已有正常入口就跳过），依赖升级后会重装重跑，日志文件能立刻判断补丁是否生效。
