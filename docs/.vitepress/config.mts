@@ -16,21 +16,6 @@ export default defineConfig({
       { text: '项目记录', link: '/projects/' }
     ],
 
-    sidebar: {
-      '/projects/': [
-        {
-          text: '项目记录',
-          items: [
-            { text: '总览', link: '/projects/' },
-            { text: '鸿象应急指挥调度平台', link: '/projects/hongxiang-gis' },
-            { text: '阿Q验货', link: '/projects/aq-inspection' },
-            { text: '墨加师家端小程序', link: '/projects/mojia-miniapp' },
-            { text: 'UpToDate 案例大赛', link: '/projects/uptodate-case' }
-          ]
-        }
-      ]
-    },
-
     socialLinks: [
       { icon: 'github', link: 'https://github.com/xiaoshuangyang' }
     ],

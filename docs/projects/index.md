@@ -13,7 +13,7 @@
 
 ## 如何写新的问题记录
 
-直接在 `docs/projects/` 下新建一个 Markdown 文件，然后在 `docs/.vitepress/config.mts` 的 sidebar 里加一条链接。推荐按下面的结构写：
+在对应项目页的「问题与解决方案记录」区加一个小节，或在 `docs/projects/` 下新建一个 Markdown 文件并从项目页链接过去。推荐按下面的结构写：
 
 ```md
 # 项目名：某个问题
